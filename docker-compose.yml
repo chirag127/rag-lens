@@ -1,0 +1,15 @@
+services:
+  rag-lens:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - rag_index:/data/index
+    environment:
+      - RAG_INDEX_DIR=/data/index
+      - RAG_EMBED_MODEL=BAAI/bge-small-en-v1.5
+      - RAG_RERANKER=cross-encoder/ms-marco-MiniLM-L-6-v2
+      - LOG_LEVEL=info
+
+volumes:
+  rag_index:

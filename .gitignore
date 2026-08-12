@@ -1,0 +1,12 @@
+.rag_index/
+.rag_eval_index/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+*.log
+eval/report.md

@@ -1,0 +1,46 @@
+{
+  "description": "Gold standard queries with relevant doc_ids for retrieval evaluation.",
+  "note": "doc_id = Path(source).stem — e.g. 'information_retrieval' for corpus/information_retrieval.md",
+  "queries": [
+    {
+      "query": "What is BM25 and how does it score documents?",
+      "relevant_doc_ids": ["information_retrieval", "rag_overview"]
+    },
+    {
+      "query": "How does HNSW approximate nearest neighbor search work?",
+      "relevant_doc_ids": ["vector_databases"]
+    },
+    {
+      "query": "What is Reciprocal Rank Fusion and why is it used in hybrid retrieval?",
+      "relevant_doc_ids": ["vector_databases", "rag_overview"]
+    },
+    {
+      "query": "Explain cross-encoder reranking and how it differs from bi-encoders",
+      "relevant_doc_ids": ["rag_overview"]
+    },
+    {
+      "query": "What evaluation metrics are used for information retrieval systems?",
+      "relevant_doc_ids": ["information_retrieval", "rag_overview"]
+    },
+    {
+      "query": "How does LanceDB support hybrid search with vector and full-text indexes?",
+      "relevant_doc_ids": ["vector_databases"]
+    },
+    {
+      "query": "What is RAG and what are its main pipeline components?",
+      "relevant_doc_ids": ["rag_overview"]
+    },
+    {
+      "query": "How does BERT differ from GPT and what is sentence-BERT used for?",
+      "relevant_doc_ids": ["nlp_fundamentals"]
+    },
+    {
+      "query": "What chunking strategies exist for RAG document preprocessing?",
+      "relevant_doc_ids": ["rag_overview"]
+    },
+    {
+      "query": "How does OpenTelemetry tracing work in a Python web service?",
+      "relevant_doc_ids": ["engineering_infrastructure"]
+    }
+  ]
+}
